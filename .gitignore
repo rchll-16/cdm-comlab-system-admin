@@ -1,0 +1,17 @@
+# Build results
+bin/
+obj/
+packages/
+*.exe
+*.dll
+*.pdb
+*.log
+
+# Visual Studio user files
+*.user
+*.suo
+*.cache
+.vs/
+
+# NuGet
+*.nupkg
